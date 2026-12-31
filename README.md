@@ -1,34 +1,26 @@
-# Retail_Sales_Analysis
-Retail sales data analysis using Python to uncover sales trends, profitability, and loss-making segments.
-Overview:
-A data analysis project that uses Python to analyze the sales performance of a retail business. The project aims to analyze sales trends, profitability, and loss-making product segments.
+# Retail Sales Analysis
 
-Key Objectives:
-Analyze sales and profit
-Identify top-selling categories and regions
-Identify loss-making sub-categories
-Visualize results for decision-making
+Analysis of sales, profitability and loss-making segments using Python and SQL.
 
-Dataset:
-Public Sample Superstore retail dataset
-~10,000 transaction records
+## Objectives
+- Analyze sales and profit by category and sub-category
+- Compare sales across regions
+- Identify loss-making sub-categories
+- Check how discounts relate to profit
 
-Key fields: Category, Sub-Category, Sales, Profit, Region
+## Dataset
+Public Sample Superstore dataset: 9,994 records (9,977 after removing duplicate rows)
 
-Tools & Skills:
-Python (pandas, matplotlib)
-Jupyter Notebook
+## Tools
+- Python (pandas, Matplotlib), Jupyter Notebook
+- SQL (SQLite): GROUP BY, HAVING, CASE, CTEs, window functions
 
-SQL Concepts: SELECT, GROUP BY, WHERE, HAVING, ORDER BY, SUM, AVG
+## Key Insights
+- Technology leads in both sales and profit
+- The West region has the highest sales
+- Furniture earns only a 2.5% profit margin
+- Tables, Bookcases and Supplies are loss-making
+- Order lines discounted above 20% lost about $135K overall
 
-Key Insights:
-Technology is the highest revenue and profit-generating category
-West region contributes the highest sales
-Furniture shows high sales but low profit
-Tables and Bookcases are major loss-making sub-categories
-
-Author:
+## Author
 D Sai Vamsi Krishna
-
-Recruiter Tip:
-This project showcases data cleaning, EDA, visualization, and business insight extraction using Python and SQL basic concepts.
